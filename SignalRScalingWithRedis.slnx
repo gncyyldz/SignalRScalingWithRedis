@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SignalRClient/SignalRClient.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SignalRServer/SignalRServer.csproj" />
+</Solution>
